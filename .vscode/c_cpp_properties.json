@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "STM32G474_GCC_Root",
+            "includePath": [
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/Core/Inc",
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/MDK-ARM/user",
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/Drivers/STM32G4xx_HAL_Driver/Inc",
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/Drivers/CMSIS/Device/ST/STM32G4xx/Include",
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/Drivers/CMSIS/Include",
+                "${workspaceFolder}/Firmware/DAC_hrtim_PR_DQ/Drivers/CMSIS/DSP/Include"
+            ],
+            "defines": [
+                "USE_HAL_DRIVER",
+                "STM32G474xx",
+                "ARM_MATH_CM4"
+            ],
+            "compilerPath": "arm-none-eabi-gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}

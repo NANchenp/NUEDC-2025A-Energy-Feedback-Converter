@@ -1,0 +1,7 @@
+{
+    "makefile.configureOnOpen": false,
+    "files.autoGuessEncoding": true,
+    "files.associations": {
+        "*.h": "c"
+    }
+}

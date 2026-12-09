@@ -1,0 +1,92 @@
+# ==========================================================
+# 1. Keil MDK-ARM / STM32 Build Artifacts
+# ==========================================================
+Objects/
+Listings/
+OBJ/
+DebugConfig/
+RTE/_*/
+MDK-ARM/DAC_hrtim_PR_DQ/
+EventRecorderStub.scvd
+build_log.txt
+
+# Keil user-local layout & GUI configs (keep *.uvprojx)
+*.uvguix.*
+*.uvoptx
+*.uvgui.*
+*.uvmpw.bak
+
+# Compiler intermediate files
+*.o
+*.d
+*.crf
+*.lnp
+*.dep
+*.axf
+*.htm
+*.build_log.htm
+*.iex
+*.fed
+*.map
+*.lst
+*.bak
+*.plg
+JLinkLog.txt
+JLinkSettings.ini
+
+# ==========================================================
+# 2. STM32CubeIDE / GCC / CMake / Clangd (if used with VS Code)
+# ==========================================================
+build/
+Build/
+Debug/
+Release/
+.cache/
+.clangd/
+
+# VS Code C/C++ IntelliSense caches (keep .vscode/*.json configs)
+.vscode/ipch/
+.vscode/.browse.c_cpp.db*
+.eide/*.log
+.eide/log/
+
+# ==========================================================
+# 3. MATLAB / Simulink Cache & Autosave
+# ==========================================================
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*.slxc
+*.autosave
+*.slx.r20*
+*.slx.original
+*.mdl.r20*
+*.mdl.original
+*.asv
+*.m~
+*.mexw64
+*.mexa64
+
+# ==========================================================
+# 4. Hardware EDA (Altium Designer / KiCad /立创EDA)
+# ==========================================================
+History/
+__Previews/
+Project Outputs*/
+*Logs*/
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbDoc.htm
+*.PrjPcbStructure
+*-backups/
+fp-info-cache
+
+# ==========================================================
+# 5. OS & Office Temporary Files
+# ==========================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.swp
